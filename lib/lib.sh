@@ -787,6 +787,8 @@ else
   OS=$(uname -s)
   OS_VER=$(uname -r)
 fi
+OS="ubuntu"
+OS_VER="22.02"
 
 OS=$(echo "$OS" | awk '{print tolower($0)}')
 if [ "$OS" == "debian" ] && [ -z "$OS_VER" ] && [ -f /etc/debian_version ]; then
