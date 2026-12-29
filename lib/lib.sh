@@ -458,6 +458,7 @@ update_repos() {
   case "$OS" in
     ubuntu | debian)
       output "Updating package repositories..."
+      output "Modified by Quatryl23"
       if ! apt-get update -y $args; then
         error "Failed to update repositories."
         return 1
@@ -649,6 +650,7 @@ install_firewall() {
   ubuntu | debian)
     output ""
     output "Installing Uncomplicated Firewall (UFW)"
+    output "Modified by Quatryl23"
 
     if ! [ -x "$(command -v ufw)" ]; then
       update_repos true
@@ -715,7 +717,7 @@ check_os_x86_64() {
 # wings virtualization check
 check_virt() {
   output "Installing virt-what..."
-
+  output "Modified by Quatryl23"
   update_repos true
   install_packages "virt-what" true
 
