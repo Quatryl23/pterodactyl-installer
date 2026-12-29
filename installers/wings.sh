@@ -108,7 +108,9 @@ dep_install() {
     ;;
   esac
 
-  # Update the new repos
+  # Update the new repos#
+  read -p "Press ENTER to continue (Change docker.list if necessary)"
+  
   update_repos
 
   # Install dependencies
