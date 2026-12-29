@@ -71,6 +71,7 @@ enable_services() {
 
 dep_install() {
   output "Installing dependencies for $OS $OS_VER..."
+  output "Modified by Quatryl23"
 
   [ "$CONFIGURE_FIREWALL" == true ] && install_firewall && firewall_ports
 
@@ -220,6 +221,7 @@ configure_mysql() {
 perform_install() {
   get_latest_versions wings
   output "Installing pterodactyl wings.."
+  output "Modified by Quatryl23"
   dep_install
   ptdl_dl
   systemd_file
