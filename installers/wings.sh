@@ -109,6 +109,7 @@ dep_install() {
   esac
 
   # Update the new repos#
+  echo "echo test"
   read -p "Press ENTER to continue (Change docker.list if necessary)"
   
   update_repos
