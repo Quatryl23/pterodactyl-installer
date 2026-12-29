@@ -100,6 +100,7 @@ while [ "$done" == false ]; do
   )
 
   output "What would you like to do?"
+  output "Modified by Quatryl23"
 
   for i in "${!options[@]}"; do
     output "[$i] ${options[$i]}"
